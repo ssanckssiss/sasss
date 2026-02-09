@@ -1,0 +1,212 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>переходник</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at top, #1f2937, #020617);
+      color: #f9fafb;
+    }
+
+    .card {
+      background: rgba(15, 23, 42, 0.9);
+      border-radius: 18px;
+      padding: 28px 26px 24px;
+      width: 100%;
+      max-width: 420px;
+      box-shadow:
+        0 20px 40px rgba(0, 0, 0, 0.6),
+        0 0 0 1px rgba(148, 163, 184, 0.2);
+      backdrop-filter: blur(18px);
+    }
+
+    .avatar {
+      width: 72px;
+      height: 72px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #38bdf8, #a855f7, #f97316);
+      padding: 2px;
+      margin-bottom: 16px;
+    }
+
+    .avatar-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: inherit;
+      background: #020617;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      font-weight: 700;
+      color: #e5e7eb;
+    }
+
+    .name {
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .tagline {
+      font-size: 14px;
+      color: #9ca3af;
+      margin-bottom: 18px;
+    }
+
+    .links-title {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #6b7280;
+      margin-bottom: 10px;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .link-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 11px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.5);
+      background: rgba(15, 23, 42, 0.7);
+      color: #e5e7eb;
+      text-decoration: none;
+      font-size: 14px;
+      transition: all 0.18s ease-out;
+    }
+
+    .link-btn span {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .link-label {
+      font-weight: 500;
+    }
+
+    .pill {
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(55, 65, 81, 0.8);
+      color: #d1d5db;
+    }
+
+    .link-btn:hover {
+      border-color: #38bdf8;
+      background: radial-gradient(circle at top left, rgba(56, 189, 248, 0.16), rgba(15, 23, 42, 0.9));
+      transform: translateY(-1px);
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.9);
+    }
+
+    .link-icon {
+      font-size: 16px;
+      opacity: 0.85;
+    }
+
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      color: #6b7280;
+      margin-top: 4px;
+    }
+
+    .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: #22c55e;
+      box-shadow: 0 0 10px rgba(34, 197, 94, 0.8);
+      margin-right: 5px;
+    }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+    }
+
+    @media (max-width: 480px) {
+      .card {
+        margin: 16px;
+        padding: 22px 20px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="avatar">
+      <div class="avatar-inner">
+        С
+      </div>
+    </div>
+
+    <div class="name">ssanckssiss</div>
+    <div class="tagline">osint.</div>
+
+    <div class="links-title">Мои ссылки</div>
+
+    <div class="links">
+      <!-- ССЫЛКА НА КАНАЛ -->
+      <a
+        class="link-btn"
+        href="https://t.me/+C8Xfsww8jyw5MDBi"  <!-- тут вставь ссылку на свой канал -->
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span>
+          <span class="link-icon">??</span>
+          <span class="link-label">Мой канал</span>
+        </span>
+        <span class="pill">Подписаться</span>
+      </a>
+
+      <!-- ССЫЛКА НА ПРОФИЛЬ -->
+      <a
+        class="link-btn"
+        href="https://t.me/vksanck"  <!-- тут вставь ссылку на свой профиль -->
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span>
+          <span class="link-icon">??</span>
+          <span class="link-label">Мой профиль</span>
+        </span>
+        <span class="pill">Написать мне</span>
+      </a>
+    </div>
+
+    <div class="footer">
+      <div class="status">
+        <span class="dot"></span>
+        <span>онлайн</span>
+      </div>
+      <span>Сделано >vksanck
+    </div>
+  </main>
+</body>
+</html>
